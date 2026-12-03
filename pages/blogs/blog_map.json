@@ -3,11 +3,17 @@
         "11" : {
             "03" : {
                 "path": "2026-11-04-old-stuff.md",
-                "title": "Old Stuff"
+                "title": "Old Stuff's Good Stuff"
             },
             "13" : {
                 "path": "2026-11-13-hos-zine.md",
                 "title": "HoS Zine"
+            }
+        },
+        "12" : {
+            "03" : {
+                "path": "2026-12-03-ditch-the-algorithm.md",
+                "title": "Ditch the Algorithm"
             }
         }
     }

@@ -304,6 +304,17 @@ body {
     background-color: rgba(0,0,255,0.1);
     width: fit-content;
 }
+#blog-content div code {
+    display: block;
+    margin: 4px 4px 4px 12px;
+    padding: 4px;
+    border-left: 1px solid blue;
+    background-color: rgba(0, 0, 255, 0.1);
+    width: fit-content;
+    max-width: calc(100vw - 68px);
+    line-break: anywhere;
+    text-wrap: wrap;
+}
 #blog-content div article {
     columns: 2 150px;
     column-gap: 8px;
