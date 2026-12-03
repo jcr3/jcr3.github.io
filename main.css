@@ -354,8 +354,9 @@ body {
     text-decoration: underline;
 }
 .share-link {
-    width: calc(20% - 24px);
-    margin-left: 40%;
+    width: 42px;
+    padding: 0 4px 0 4px !important;
+    margin-left: calc(50% - 25px);
     margin-top: 8px;
     text-align: center;
 
